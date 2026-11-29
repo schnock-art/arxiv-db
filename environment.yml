@@ -46,7 +46,7 @@ dependencies:
   - sqlite=3.41.2
   - stack_data=0.6.2
   - tk=8.6.13
-  - tornado=6.3.3
+  - tornado=6.6.1
   - traitlets=5.13.0
   - typing_extensions=4.8.0
   - tzdata=2023c
@@ -69,7 +69,7 @@ dependencies:
       - black==23.11.0
       - build==1.0.3
       - cachecontrol==0.13.1
-      - certifi==2023.7.22
+      - certifi==2026.11.20
       - cfgv==3.4.0
       - charset-normalizer==3.3.2
       - cleo==2.1.0
