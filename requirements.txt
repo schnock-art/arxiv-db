@@ -8,7 +8,7 @@ backports.functools-lru-cache @ file:///home/conda/feedstock_root/build_artifact
 black==23.11.0
 build==1.0.3
 CacheControl==0.13.1
-certifi==2023.7.22
+certifi==2026.11.20
 cfgv==3.4.0
 charset-normalizer==3.3.2
 cleo==2.1.0
@@ -111,7 +111,7 @@ starlette==0.27.0
 tokenize-rt==5.2.0
 tomli==2.0.1
 tomlkit==0.12.3
-tornado @ file:///D:/bld/tornado_1695373547508/work
+tornado==6.6.1
 traitlets @ file:///home/conda/feedstock_root/build_artifacts/traitlets_1698671135544/work
 trove-classifiers==2023.11.14
 typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/typing_extensions_1695040754690/work
